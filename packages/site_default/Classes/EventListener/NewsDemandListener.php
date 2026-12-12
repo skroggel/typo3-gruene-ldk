@@ -46,13 +46,17 @@ class NewsDemandListener
             $settings = $event->getSettings();
             $demand = $event->getDemand();
 
-            // 0 = show all, 1 = show no events, 2 = show only events
+            // 0 = show all, 1 = show no events, 2 = show only events, 3 = show news and next event
             switch ((int)($settings['eventRestriction'] ?? 0)) {
                 case 1:
                     $demand->setTypes([0,1,2]);
                     break;
                 case 2:
                     $demand->setTypes([3]);
+                    break;
+                case 3:
+                    $demand->setTypes([0,1,2,3]);
+                    $demand->setOrder('news_next_event desc');
                     break;
                 case 0:
                 default:
