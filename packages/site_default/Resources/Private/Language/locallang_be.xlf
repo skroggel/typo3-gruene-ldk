@@ -31,7 +31,7 @@
 				<source>Show only events</source>
 			</trans-unit>
 			<trans-unit id="flexforms_news.eventRestriction.I.3">
-				<source>Show news and the next event</source>
+				<source>Show news and only the next event</source>
 			</trans-unit>
 		</body>
 	</file>
