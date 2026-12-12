@@ -6,9 +6,13 @@ call_user_func(
 
         // labels for list view in BE madj2k_header
         $GLOBALS['TCA']['tt_content']['ctrl']['label_alt_force'] = true;
-        $GLOBALS['TCA']['tt_content']['ctrl']['label_alt'] = 'madj2k_hero,madj2k_header,madj2k_quote,madj2k_link_label,subheader,' .
+        $GLOBALS['TCA']['tt_content']['ctrl']['label_alt'] = 'madj2k_hero,madj2k_hero2,madj2k_header,madj2k_quote,madj2k_link_label,header,subheader,' .
             'bodytext,list_type,CType';
+        $GLOBALS['TCA']['tt_content']['ctrl']['label_alt_combine'] = 'madj2k_hero,madj2k_hero2,madj2k_header,madj2k_quote,madj2k_link_label,header,subheader';
 
+        foreach ($GLOBALS['TCA']['tt_content']['types'] as $type => $subArray) {
+            $GLOBALS['TCA']['tt_content']['types'][$type]['previewRenderer'] = \Madj2k\SiteDefault\TCA\PreviewRenderer::class;
+        }
 
         /**
          * Remove fields from plugins, that we don't need

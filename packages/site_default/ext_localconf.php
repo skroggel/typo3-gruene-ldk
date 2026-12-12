@@ -54,4 +54,3 @@ call_user_func(
 	'site_default'
 );
 
-
