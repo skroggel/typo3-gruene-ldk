@@ -10,6 +10,7 @@ $EM_CONF[$_EXTKEY] = [
     'constraints' => [
         'depends' => [
             'typo3' => '13.4.0-13.4.99',
+            'scheduler' => '13.4.0-13.4.99',
             'fluid_styled_content' => '13.4.0-13.4.99',
             'rte_ckeditor' => '13.4.0-13.4.99',
             'content_blocks' => '1.3.15-1.3.99',

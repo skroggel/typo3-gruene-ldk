@@ -39,6 +39,10 @@
 				<source>Show only events</source>
 				<target>Zeige nur Veranstaltungen</target>
 			</trans-unit>
+			<trans-unit id="flexforms_news.eventRestriction.I.3">
+				<source>Show news and the next event</source>
+				<target>News und nächsten Termin anzeigen</target>
+			</trans-unit>
 		</body>
 	</file>
 </xliff>

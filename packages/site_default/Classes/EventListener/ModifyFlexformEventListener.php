@@ -48,7 +48,11 @@ class ModifyFlexformEventListener
             if (
                 ($identifier['type'] ?? '') === 'tca'
                 && ($identifier['tableName'] ?? '') === 'tt_content'
-                && ($identifier['dataStructureKey'] ?? '') === '*,news_pi1'
+                && in_array(
+                    (string)($identifier['dataStructureKey'] ?? ''),
+                    ['news_pi1', '*,news_pi1', 'news_newsliststicky', '*,news_newsliststicky'],
+                    true
+                )
             ) {
 
                 $file = GeneralUtility::getFileAbsFileName('EXT:site_default/Configuration/FlexForms/News.xml');

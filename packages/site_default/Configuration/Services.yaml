@@ -1,9 +1,23 @@
 services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  Madj2k\SiteDefault\Command\:
+    resource: '../Classes/Command/*'
+
   Madj2k\SiteDefault\EventListener\NewsDemandListener:
     tags:
       - name: event.listener
         identifier: 'sitedefault-news-demand'
         event: GeorgRinger\News\Event\CreateDemandObjectFromSettingsEvent
+
+  Madj2k\SiteDefault\EventListener\NewsEventRestrictionListener:
+    tags:
+      - name: event.listener
+        identifier: 'sitedefault-news-event-restriction'
+        event: GeorgRinger\News\Event\ModifyDemandRepositoryEvent
 
   Madj2k\SiteDefault\EventListener\ModifyFlexformEventListener:
     tags:
