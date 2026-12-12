@@ -25,7 +25,7 @@
 
 			<trans-unit id="flexforms_news.eventRestriction">
 				<source>Display of events</source>
-				<target>Anzeige von Veranstaltungen</target>
+				<target>Anzeige von Terminen</target>
 			</trans-unit>
 			<trans-unit id="flexforms_news.eventRestriction.I.0">
 				<source>Show all</source>
@@ -33,15 +33,15 @@
 			</trans-unit>
 			<trans-unit id="flexforms_news.eventRestriction.I.1">
 				<source>Show no events</source>
-				<target>Zeige keine Veranstaltungen</target>
+				<target>Zeige keine Termine</target>
 			</trans-unit>
 			<trans-unit id="flexforms_news.eventRestriction.I.2">
 				<source>Show only events</source>
-				<target>Zeige nur Veranstaltungen</target>
+				<target>Zeige nur Termine</target>
 			</trans-unit>
 			<trans-unit id="flexforms_news.eventRestriction.I.3">
-				<source>Show news and the next event</source>
-				<target>News und nächsten Termin anzeigen</target>
+				<source>Show news and only the next event</source>
+				<target>News und nur den nächsten Termin anzeigen</target>
 			</trans-unit>
 		</body>
 	</file>
