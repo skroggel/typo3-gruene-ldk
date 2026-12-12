@@ -48,8 +48,8 @@ call_user_func(
         $GLOBALS['TYPO3_CONF_VARS']['FE']['cacheHash']['excludedParameters'][] =
             'tx_news_pi1[overwriteDemand][order]';
 
-        $GLOBALS['TYPO3_CONF_VARS']['FE']['cacheHash']['excludedParameters'][] =
-            'tx_news_pi1[currentPage]';
+        /*$GLOBALS['TYPO3_CONF_VARS']['FE']['cacheHash']['excludedParameters'][] =
+            'tx_news_pi1[currentPage]';*/
     },
 	'site_default'
 );
